@@ -1,6 +1,6 @@
 # NOR_GATE
-## REG NUM :
-## NAME :
+## REG NUM : 212226370001
+## NAME : Kristina R Katherin
 ## EXPERIMENT 2.b Design CMOS NOR gate and perform Transient and Operating Point (OP) analysis.
 
 ## Aim:To design CMOS NOR gate and performTransient and Operating Point (OP) analysis.
@@ -59,6 +59,8 @@ When simulation finishes, the transient automatically will be popped up along fi
 
 
 ## Waveforms: 
+<img width="1344" height="756" alt="1b" src="https://github.com/user-attachments/assets/49a10551-9680-4150-a4b3-9217bc051242" />
+
 
 ## RESULT:
 Design and Transient analysis of CMOS NOR gate successfully verified.
